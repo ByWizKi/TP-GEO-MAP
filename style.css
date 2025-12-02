@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin: 0 0 20px 0;
+    width: 100%;
+    max-width: 1200px;
+}
+
+#slider {
+    width: 80%;
+    max-width: 600px;
+    margin: 10px auto;
+    display: block;
+}
+
+#day {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+}
+
+#map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    max-width: 100%;
+    overflow: hidden;
+}
+
+svg {
+    display: block;
+    background-color: #fff;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1000px) {
+    #map-container {
+        width: 100%;
+        margin: 20px 10px;
+    }
+
+    svg {
+        width: 100%;
+        height: auto;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    #slider {
+        width: 90%;
+    }
+
+    #legend-content {
+        gap: 5px;
+    }
+
+    .legend-color {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+.departement {
+    stroke: #fff;
+    stroke-width: 0.5px;
+    cursor: pointer;
+}
+
+.departement:hover {
+    stroke-width: 2px;
+    stroke: #333;
+}
+
+#legend {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+}
+
+#legend-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 0 10px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #888;
+}
+
+.tooltip {
+    position: absolute;
+    text-align: left;
+    padding: 8px;
+    font: 12px sans-serif;
+    background: lightsteelblue;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.tooltip.visible {
+    opacity: 0.9;
+}
+

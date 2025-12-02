@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Évolution des déchets DEEE en France (2009-2019)</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Évolution des déchets DEEE en France (2009-2019)</h1>
+
+    <div style="width: 100%; max-width: 1200px; text-align: center;">
+        <input id="slider" type="range" value="0" min="0" max="6" step="1" />
+        <span id="day">day</span>
+    </div>
+
+    <div id="map-container"></div>
+
+    <div id="legend">
+        <h3>Légende (tonnes)</h3>
+        <div id="legend-content"></div>
+    </div>
+
+    <div id="tooltip" class="tooltip"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
